@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# Build
+build/
+dist/
+*.egg-info/
+
+# Model Files (optional)
+# Uncomment if model is large
+# models/*.pkl
+
+# Data Files
+data/*.csv
+!data/.gitkeep
+
+# Temporary files
+*.tmp
+*.bak
+
+# PyQt
+*.ui.autosave
+
+# Arduino
+*.hex
+
+# TensorFlow
+logs/
+checkpoints/
+
+# Cache
+.cache/
+.pytest_cache/
+
+# MoviePy cache
+media/
+temp/
+
+# OpenCV outputs
+output/
+captures/
+recordings/

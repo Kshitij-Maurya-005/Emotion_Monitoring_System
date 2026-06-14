@@ -1,0 +1,29 @@
+# Core scientific stack
+numpy>=1.26,<2.2
+pandas>=2.3
+scikit-learn>=1.5
+scipy>=1.13
+joblib>=1.3
+
+# GUI + plotting
+PyQt5>=5.15
+pyqtgraph>=0.13
+
+# OpenCV (with GUI support, not headless)
+opencv-python>=4.9
+opencv-contrib-python>=4.9
+
+# Serial communication (Arduino)
+pyserial>=3.5
+
+# Emotion detection
+fer>=22.5
+moviepy>=2.0.0
+
+# Deep learning frameworks (needed by fer)
+tensorflow>=2.15,<2.20
+torch>=2.2
+torchvision>=0.17
+
+# Misc utilities
+matplotlib>=3.8
